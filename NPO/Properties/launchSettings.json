@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NPO (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "NPO (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

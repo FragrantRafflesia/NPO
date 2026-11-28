@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Page
+    x:Class="NPO.Pages.HomePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="using:NPO.Pages"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Loaded="Page_Loaded"
+    mc:Ignorable="d">
+
+    <Grid Padding="24,16,24,16" RowSpacing="24" Background="{ThemeResource SolidBackgroundFillColorTertiaryBrush}">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <TextBlock Style="{StaticResource TitleTextBlockStyle}" Text="Node Status" />
+        <Grid Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Top" ColumnSpacing="12" RowSpacing="4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Ellipse x:Name="RigThrottlingIndicator" Width="20" Height="20" Fill="Gray" VerticalAlignment="Center" />
+            <TextBlock Grid.Column="1" x:Name="RigThrottlingText" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading rig status..." />
+            <TextBlock Grid.Row="1" Grid.Column="1" x:Name="RigThrottlingDetails" TextWrapping="Wrap" />
+        </Grid>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Top" Spacing="4">
+            <TextBlock HorizontalAlignment="Right" Text="Connected IP" />
+            <TextBlock x:Name="ConnectedIpText" HorizontalAlignment="Right" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="ConnectedIpDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+        </StackPanel>
+        <Grid Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Top" ColumnSpacing="12" RowSpacing="4">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Ellipse x:Name="StatusIndicator" Width="20" Height="20" Fill="Gray" VerticalAlignment="Center" />
+            <TextBlock Grid.Column="1" x:Name="StatusText" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading status..." />
+            <TextBlock Grid.Row="1" Grid.Column="1" x:Name="StatusDetails" TextWrapping="Wrap" />
+        </Grid>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Center" Spacing="4">
+            <TextBlock HorizontalAlignment="Left" Text="Closest Hops" />
+            <TextBlock x:Name="ClosestHopsText" HorizontalAlignment="Left" Style="{StaticResource TitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="ClosestHopsDetails" HorizontalAlignment="Left" TextWrapping="Wrap" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="8">
+            <TextBlock HorizontalAlignment="Center" Text="Heat" />
+            <TextBlock x:Name="HeatText" HorizontalAlignment="Center" Style="{StaticResource TitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="HeatDetails" HorizontalAlignment="Center" TextWrapping="Wrap" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Left" VerticalAlignment="Bottom" Spacing="4">
+            <TextBlock HorizontalAlignment="Left" Text="Trust" />
+            <TextBlock x:Name="TrustText" HorizontalAlignment="Left" Style="{StaticResource TitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="TrustDetails" HorizontalAlignment="Left" TextWrapping="Wrap" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Bottom" Spacing="4">
+            <TextBlock HorizontalAlignment="Center" Text="Investigations" />
+            <TextBlock x:Name="InvestigationsText" HorizontalAlignment="Center" Style="{StaticResource TitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="InvestigationsDetails" HorizontalAlignment="Center" TextWrapping="Wrap" />
+        </StackPanel>
+        <StackPanel Grid.Row="1" HorizontalAlignment="Right" VerticalAlignment="Bottom" Spacing="4">
+            <TextBlock HorizontalAlignment="Right" Text="BTC Total" />
+            <TextBlock x:Name="BtcTotalText" HorizontalAlignment="Right" Style="{StaticResource TitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="BtcTotalDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+            <TextBlock HorizontalAlignment="Right" Text="BTC Hot" />
+            <TextBlock x:Name="BtcHotText" HorizontalAlignment="Right" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="BtcHotDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+            <TextBlock HorizontalAlignment="Right" Text="BTC Cold" />
+            <TextBlock x:Name="BtcColdText" HorizontalAlignment="Right" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="BtcColdDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+            <TextBlock HorizontalAlignment="Right" Text="BTC Taint (% of total)" />
+            <TextBlock x:Name="BtcTaintText" HorizontalAlignment="Right" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="BtcTaintDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+            <TextBlock HorizontalAlignment="Right" Text="BTC Total Value (USD)" />
+            <TextBlock x:Name="BtcTotalUsdText" HorizontalAlignment="Right" Style="{StaticResource SubtitleTextBlockStyle}" Text="Loading..." />
+            <TextBlock x:Name="BtcTotalUsdDetails" HorizontalAlignment="Right" TextWrapping="Wrap" />
+        </StackPanel>
+    </Grid>
+</Page>
